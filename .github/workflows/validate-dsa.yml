@@ -22,7 +22,7 @@ jobs:
           set -e
           while IFS= read -r -d '' file; do
             python -m py_compile "$file"
-          done < <(find problems -type f -name 'solution.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
+          done < <(find problems -type f -path '*/python/*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
 
   java-compile:
     runs-on: ubuntu-latest
@@ -43,7 +43,7 @@ jobs:
           mkdir -p /tmp/dsa-java
           while IFS= read -r -d '' file; do
             javac -d /tmp/dsa-java "$file"
-          done < <(find problems -type f -path '*/java/Solution.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
+          done < <(find problems -type f -path '*/java/*.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
 
   repository-contract:
     runs-on: ubuntu-latest
@@ -87,3 +87,12 @@ jobs:
           do
             grep -q '👁️ Visualize Mode' "$file"
           done
+
+      - name: Verify every problem has a dedicated test-case document
+        shell: bash
+        run: |
+          set -e
+          problem_count=$(find problems -mindepth 2 -maxdepth 2 -type d | wc -l)
+          test_count=$(find problems -type f -path '*/tests/test_cases.md' | wc -l)
+          test "$problem_count" -eq "$test_count"
+          echo "Problem folders with documented tests: $test_count / $problem_count"
