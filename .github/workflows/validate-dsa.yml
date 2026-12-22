@@ -16,13 +16,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Compile Python solutions
+      - name: Compile optimized and brute-force Python sources
         shell: bash
         run: |
           set -e
           while IFS= read -r -d '' file; do
             python -m py_compile "$file"
-          done < <(find problems -type f -path '*/python/*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
+          done < <(find problems -type f -name '*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
 
   java-compile:
     runs-on: ubuntu-latest
@@ -36,14 +36,36 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Compile Java solutions
+      - name: Compile optimized and brute-force Java sources
         shell: bash
         run: |
           set -e
           mkdir -p /tmp/dsa-java
           while IFS= read -r -d '' file; do
             javac -d /tmp/dsa-java "$file"
-          done < <(find problems -type f -path '*/java/*.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
+          done < <(find problems -type f -name '*.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
+
+  brute-force-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify all 75 brute-force problem baselines
+        shell: bash
+        run: |
+          set -e
+          java_count=$(find problems -type f -path '*/brute-force/java/BruteForce*.java' | wc -l)
+          python_count=$(find problems -type f -path '*/brute-force/python/brute_force.py' | wc -l)
+          guide_count=$(find problems -type f -path '*/brute-force/README.md' | wc -l)
+
+          test "$java_count" -eq 75
+          test "$python_count" -eq 75
+          test "$guide_count" -eq 75
+
+          echo "Java baselines: $java_count"
+          echo "Python baselines: $python_count"
+          echo "Per-problem dry-run guides: $guide_count"
 
   repository-contract:
     runs-on: ubuntu-latest
