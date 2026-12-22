@@ -24,6 +24,9 @@ jobs:
             python -m py_compile "$file"
           done < <(find problems -type f -path '*/python/*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
 
+      - name: Run executable core Python tests
+        run: python scripts/test_core_solutions.py
+
   java-compile:
     runs-on: ubuntu-latest
     steps:
