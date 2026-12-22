@@ -11,7 +11,7 @@ From each cell recursively try moving right and down; count the paths reaching t
 
 ## 2. Dry run
 
-2x3 grid: from (0,0), paths are RR-D, R-DR, R-DD, DRR, D-RD, DDR; total=3? Use the two standard monotone moves: total paths for 2x3 is 3.
+2-row by 3-column grid: exactly one move down and two moves right are required. The valid sequences are RRD, RDR and DRR, so there are 3 paths.
 
 ## 3. Pseudocode
 
