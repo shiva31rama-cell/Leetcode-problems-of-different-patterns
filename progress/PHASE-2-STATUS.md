@@ -1,33 +1,36 @@
 # Phase 2 — Core Pattern Modules
 
-Status: **core set complete**
+## Repository implementation status
 
-Every core representative below now has a learning explanation plus Java and Python implementation.
+The repository contains representative core pattern folders and Java/Python implementations for most of the learning sequence. The earlier label "core set complete" is a curriculum milestone, not a statement that every planned core problem has been implemented or independently mastered.
 
-| Pattern | Representative problem | Java | Python | Explanation |
-|---|---|---:|---:|---:|
-| Hashing | Two Sum | ✅ | ✅ | ✅ |
-| Two Pointers | Two Sum II | ✅ | ✅ | ✅ |
-| Sliding Window | Longest Substring Without Repeating Characters | ✅ | ✅ | ✅ |
-| Prefix Sum | Subarray Sum Equals K | ✅ | ✅ | ✅ |
-| Binary Search | Binary Search | ✅ | ✅ | ✅ |
-| Stack | Valid Parentheses | ✅ | ✅ | ✅ |
-| Monotonic Stack | Daily Temperatures | ✅ | ✅ | ✅ |
-| Linked List | Linked List Cycle | ✅ | ✅ | ✅ |
-| Trees | Binary Tree Level Order Traversal | ✅ | ✅ | ✅ |
-| Graphs | Number of Islands | ✅ | ✅ | ✅ |
-| Heap | Kth Largest Element in an Array | ✅ | ✅ | ✅ |
-| Greedy | Jump Game | ✅ | ✅ | ✅ |
-| Backtracking | Subsets | ✅ | ✅ | ✅ |
-| Dynamic Programming | House Robber | ✅ | ✅ | ✅ |
-| Trie | Implement Trie | ✅ | ✅ | ✅ |
-| Bit Manipulation | Single Number | ✅ | ✅ | ✅ |
+| Pattern group | Representative path | Inventory note |
+|---|---|---|
+| Hashing | `problems/01-hashing/` | Two Sum exists in Java/Python |
+| Two pointers | `problems/02-two-pointers/` | Two Sum II and 3Sum exist |
+| Sliding window | `problems/03-sliding-window/` | Two representative problems exist |
+| Prefix sum | `problems/04-prefix-sum/` | Subarray Sum Equals K exists |
+| Binary search | `problems/05-binary-search/` | Basic and rotated search exist |
+| Stack | `problems/06-stack/` | Min Stack uses legacy filenames |
+| Monotonic stack | `problems/07-monotonic-stack/` | Daily Temperatures and Next Greater exist |
+| Linked list | `problems/08-linked-list/` | Cycle and reversal exist |
+| Trees | `problems/09-trees/` | BFS and DFS examples exist |
+| Graphs | `problems/10-graphs/` | Islands and Provinces exist |
+| Heap | `problems/11-heap/`, `problems/11-heaps/` | Naming inconsistency retained for compatibility |
+| Greedy | `problems/12-greedy/` | Jump Game and Assign Cookies exist |
+| Backtracking | `problems/13-backtracking/` | Subsets and Permutations exist |
+| Dynamic programming | `problems/14-dynamic-programming/` | House Robber and Coin Change exist |
+| Trie | `problems/15-trie/` | Trie and Word Search variant exist |
+| Bit manipulation | `problems/16-bit-manipulation/` | Single Number and Counting Bits exist |
 
-## Language practice layer
+## What remains for a genuinely complete core course
 
-- `courses/java/PATTERN-EXAMPLES.md` — Java-specific simple → medium progression.
-- `courses/python/PATTERN-EXAMPLES.md` — Python-specific simple → medium progression.
+- Fill dedicated test directories for foundational modules.
+- Normalize legacy names carefully without breaking LeetCode signatures or references.
+- Add executable correctness tests, not only syntax compilation.
+- Implement planned core problems currently listed only as practice extensions (for example Valid Anagram, Group Anagrams and Longest Consecutive Sequence).
+- Add a mixed-pattern assessment that does not reveal the pattern.
 
-## Completion standard
+## Learner progress
 
-A core module is complete when the explanation, recognition clues, brute-force idea, optimized idea, complexity, Java implementation, and Python implementation are present. The next phase adds multiple variations and advanced combinations around these foundations.
+Personal completion is recorded only in `progress/LEARNING_TRACKER.md`. Do not infer learner mastery from repository file presence.
