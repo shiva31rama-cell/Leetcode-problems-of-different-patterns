@@ -22,7 +22,7 @@ jobs:
           set -e
           while IFS= read -r -d '' file; do
             python -m py_compile "$file"
-          done < <(find problems -type f -name 'solution.py' -print0)
+          done < <(find problems -type f -name 'solution.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
 
   java-compile:
     runs-on: ubuntu-latest
@@ -43,7 +43,7 @@ jobs:
           mkdir -p /tmp/dsa-java
           while IFS= read -r -d '' file; do
             javac -d /tmp/dsa-java "$file"
-          done < <(find problems -type f -path '*/java/Solution.java' -print0)
+          done < <(find problems -type f -path '*/java/Solution.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
 
   repository-contract:
     runs-on: ubuntu-latest
