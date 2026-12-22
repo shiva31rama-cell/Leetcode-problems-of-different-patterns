@@ -7,6 +7,9 @@ This is the inventory of problem modules in the repository, not a claim that eve
 | # | Problem | Main pattern | Difficulty | Repository path |
 |---:|---|---|---|---|
 | 1 | Two Sum | Hash map / complement | Easy | `problems/01-hashing/001-two-sum/` |
+| 2 | Valid Anagram | Frequency counting | Easy | `problems/01-hashing/002-valid-anagram/` |
+| 3 | Group Anagrams | Canonical key + hashing | Medium | `problems/01-hashing/003-group-anagrams/` |
+| 4 | Longest Consecutive Sequence | Hash set / sequence boundaries | Medium | `problems/01-hashing/004-longest-consecutive-sequence/` |
 | 2 | Two Sum II | Two pointers | Medium | `problems/02-two-pointers/001-two-sum-ii/` |
 | 3 | 3Sum | Sorting + two pointers | Medium | `problems/02-two-pointers/002-3sum/` |
 | 4 | Longest Substring Without Repeating Characters | Sliding window + set/map | Medium | `problems/03-sliding-window/001-longest-substring-without-repeating-characters/` |
