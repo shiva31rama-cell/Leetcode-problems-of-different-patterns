@@ -4,7 +4,7 @@ This branch is the deliberately slower learning track for the existing optimized
 
 ## What is in this branch?
 
-- Every one of the **75 existing problem folders** has a `brute-force/README.md`.
+- Every one of the **78 existing problem folders** has a `brute-force/README.md`.
 - Each per-problem README explains the simplest baseline, a small dry run, pseudocode-level steps, complexity, and the optimized source to compare against.
 - `BRUTE-FORCE/PROBLEM-BY-PROBLEM-BASELINES.md` contains the complete problem index.
 - `BRUTE-FORCE/CORE-CODE-EXAMPLES.md` contains clear Java/Python brute-force code examples for representative beginner/intermediate patterns.
@@ -47,4 +47,4 @@ For some advanced general-algorithm exercises (for example SCC, articulation poi
 
 ## Open source code directly
 
-Use the [all-problem source index](BASELINE-SOURCE-INDEX.md) to open each of the 75 Java baselines, 75 Python baselines and its matching walkthrough without navigating folder by folder.
+Use the [all-problem source index](BASELINE-SOURCE-INDEX.md) to open each of the 78 Java baselines, 78 Python baselines and its matching walkthrough without navigating folder by folder.

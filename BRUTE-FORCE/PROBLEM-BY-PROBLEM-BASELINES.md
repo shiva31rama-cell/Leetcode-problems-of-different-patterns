@@ -90,3 +90,7 @@ Each walkthrough contains:
 - link to the optimized README and source.
 
 For advanced general DSA modules, the input conventions differ between platforms. The walkthrough describes the algorithmic baseline rather than inventing a LeetCode function signature.
+
+076. [Valid Anagram](../problems/01-hashing/002-valid-anagram/brute-force/README.md) — character sorting baseline
+077. [Group Anagrams](../problems/01-hashing/003-group-anagrams/brute-force/README.md) — pairwise sorted-key comparison
+078. [Longest Consecutive Sequence](../problems/01-hashing/004-longest-consecutive-sequence/brute-force/README.md) — repeated linear search

@@ -89,3 +89,7 @@ Open the problem-specific Java and Python baseline code directly. These solution
 - Dry-run explanation: `brute-force/README.md` inside each problem's own folder.
 
 Each problem keeps its baseline separate from its optimized Java/Python source. Do not overwrite the main solution with a brute-force submission.
+
+| 076 | valid anagram | [Java](../problems/01-hashing/002-valid-anagram/brute-force/java/BruteForce076.java) | [Python](../problems/01-hashing/002-valid-anagram/brute-force/python/brute_force.py) | [Walkthrough](../problems/01-hashing/002-valid-anagram/brute-force/README.md) |
+| 077 | group anagrams | [Java](../problems/01-hashing/003-group-anagrams/brute-force/java/BruteForce077.java) | [Python](../problems/01-hashing/003-group-anagrams/brute-force/python/brute_force.py) | [Walkthrough](../problems/01-hashing/003-group-anagrams/brute-force/README.md) |
+| 078 | longest consecutive sequence | [Java](../problems/01-hashing/004-longest-consecutive-sequence/brute-force/java/BruteForce078.java) | [Python](../problems/01-hashing/004-longest-consecutive-sequence/brute-force/python/brute_force.py) | [Walkthrough](../problems/01-hashing/004-longest-consecutive-sequence/brute-force/README.md) |

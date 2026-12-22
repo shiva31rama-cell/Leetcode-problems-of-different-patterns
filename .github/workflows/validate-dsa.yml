@@ -51,7 +51,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Verify all 75 brute-force problem baselines
+      - name: Verify all 78 brute-force problem baselines
         shell: bash
         run: |
           set -e
@@ -59,9 +59,9 @@ jobs:
           python_count=$(find problems -type f -path '*/brute-force/python/brute_force.py' | wc -l)
           guide_count=$(find problems -type f -path '*/brute-force/README.md' | wc -l)
 
-          test "$java_count" -eq 75
-          test "$python_count" -eq 75
-          test "$guide_count" -eq 75
+          test "$java_count" -eq 78
+          test "$python_count" -eq 78
+          test "$guide_count" -eq 78
 
           echo "Java baselines: $java_count"
           echo "Python baselines: $python_count"
