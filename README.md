@@ -198,3 +198,20 @@ See [Course Architecture](COURSE-ARCHITECTURE.md), [Java course](courses/java/RE
 The latest structure audit found 75 problem directories: 75 have a README, 72 have the standard `java/Solution.java` filename, 73 have the standard `python/solution.py` filename, and 36 have dedicated `tests/test_cases.md` files. Some older modules use platform-specific filenames or rely on the central test catalogue. File presence is not evidence of personal mastery; use [the Learning Tracker](progress/LEARNING_TRACKER.md) to record work independently completed.
 
 The current GitHub Actions workflow checks Python syntax, Java compilation for standard `Solution.java` files and selected advanced-module structure. It does not execute every solution against every documented test case, so a green workflow is not proof of full algorithmic correctness.
+
+
+## Repository structure and external study links
+
+- [Understand the folder structure](REPO-STRUCTURE.md)
+- [Direct LeetCode links + Take U Forward articles/videos + placement drives](problem-bank/EXTERNAL-PROBLEM-RESOURCES.md)
+- [Placement interview preparation](INTERVIEW-PREPARATION.md)
+- [Pattern modules and study roadmap](problem-bank/PATTERN-MODULES-AND-ROADMAP.md)
+
+## Brute-force and dry-run learning branch
+
+A separate branch named **`brute-force-and-dry-run`** contains a per-problem brute-force walkthrough and dry-run document for all 75 problem folders. It also includes a core Java/Python code-example book and a repeatable dry-run routine.
+
+Open the branch here:
+[brute-force-and-dry-run](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns/tree/brute-force-and-dry-run)
+
+Recommended study order: attempt the baseline first, dry-run it, implement it yourself, and only then compare with the optimized solution on `main`.
