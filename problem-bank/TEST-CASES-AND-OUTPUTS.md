@@ -334,3 +334,16 @@ Every new problem module must include:
 ## 24. Java + Python parity
 
 The Java and Python implementation of a problem should solve the **same logical test cases**. Syntax can differ; the algorithm and expected output must agree.
+
+
+## Additional advanced test coverage audit
+
+The advanced family modules have dedicated `tests/test_cases.md` files. The earlier foundational modules are still partly documented in this central catalogue rather than in individual test folders. When filling that gap, preserve test intent and include:
+- normal and boundary inputs;
+- duplicates and negative values where valid;
+- empty/null inputs where the platform permits them;
+- impossible/no-solution cases;
+- regression cases for a discovered bug;
+- expected outputs for both Java and Python implementations.
+
+A documented test is not yet an executable test. Prefer small deterministic unit tests that call each implementation and assert results, then include those test commands in CI.
