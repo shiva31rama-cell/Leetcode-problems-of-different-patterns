@@ -129,6 +129,14 @@ The following are official programme or job pages, not promises that every vacan
 
 Never pay an individual or unofficial group for a job application, referral, offer letter or interview slot. Use the official company domain for application submission.
 
+
+### Company-wise recent interview questions
+
+The current Take U Forward preparation home page has a **Practice what they actually ask** section. It lets learners choose a company and a recent-question window (30, 90 or 180 days); its page states that the list updates monthly. This is a company-question practice resource, not a job notification. Some company-tagged practice features may require an account or paid access, so check the current page before relying on a feature.  
+Link: [Take U Forward — company-wise question practice](https://takeuforward.org/)
+
+The current [Striver A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet) shows a structured 495-problem path, including programming fundamentals, Java/Python language basics, dry runs, edge cases, debugging and pattern practice. Use it as a complementary course, not as a replacement for writing your own code in this repository.
+
 ## Other placement preparation links
 
 | Skill area | Resource |
