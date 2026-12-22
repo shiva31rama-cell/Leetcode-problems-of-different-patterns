@@ -1,21 +1,21 @@
-# 📈 DSA Learning Tracker
+# DSA Learning Tracker
 
-Use this file to track **mastery**, not just accepted submissions.
+This is the learner's personal progress record. Update it after actually attempting problems. Repository files are not evidence of independent mastery.
 
-## Pattern mastery levels
+## Status legend
 
-- ⬜ Not started
-- 🟡 Learning
-- 🟢 Can solve guided problem
-- 🔵 Can recognize independently
-- 🟣 Can solve variations
-- ✅ Can explain and implement from scratch
+- ⬜ Not attempted
+- 🟡 Studying / needs notes
+- 🟢 Solved with hints
+- 🔵 Solved independently once
+- 🟣 Solved independently again and handled a variation
+- ✅ Can explain, implement and defend complexity without notes
 
-## Core patterns
+## Core pattern tracker
 
-| Pattern | Java | Python | Recognition | Variations | Status |
+| Pattern | Java | Python | Recognition | Variation | Explain aloud |
 |---|---|---|---|---|---|
-| Hashing | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Hashing / Frequency | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Two Pointers | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Sliding Window | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Prefix Sum | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -25,28 +25,37 @@ Use this file to track **mastery**, not just accepted submissions.
 | Monotonic Stack | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Heap / Priority Queue | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Intervals | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Tree DFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Tree BFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Graph DFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Graph BFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Tree DFS / BFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Graph DFS / BFS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Union-Find | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Topological Sort | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Backtracking | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Shortest Paths / MST | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Greedy | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Backtracking | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Dynamic Programming | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Trie | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Bit Manipulation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Advanced Structures / DP | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
-## Rule for marking a pattern mastered
+## Problem-level session log
 
-A pattern is not mastered just because one problem was accepted.
+| Date | Problem | Language | Time | Result | Hint used? | Main mistake | Revisit date |
+|---|---|---|---:|---|---|---|---|
+| YYYY-MM-DD | Example: Two Sum | Java | 25 min | Independent / Hints / Unsolved | No / Yes | State what failed | +1 / +3 / +7 days |
 
-Mark it as mastered only when you can:
+## Mastery checklist
 
-1. Explain the pattern in your own words.
-2. Recognize it from a new problem.
-3. Derive the approach without looking at the solution.
-4. Implement it in the active language.
-5. State time and space complexity.
-6. Explain why the solution works.
-7. Handle at least one variation.
+Before marking a pattern ✅:
+1. Explain the pattern without reading the README.
+2. Identify it in an unseen problem from constraints, not keywords alone.
+3. Derive brute force and its cost.
+4. Derive the optimization and state its invariant.
+5. Implement from a blank file.
+6. Test empty, smallest, duplicate, negative and no-answer cases where relevant.
+7. State time and auxiliary-space complexity accurately.
+8. Solve one meaningful variation.
+9. Explain the solution aloud in interview order.
+
+## Repository inventory snapshot
+
+At the audited revision: 75 problem directories, 75 READMEs, 72 standard `java/Solution.java` paths, 73 standard `python/solution.py` paths and 36 dedicated `tests/test_cases.md` files. Some older modules use alternative filenames. This is an inventory only, not a learner completion record.
