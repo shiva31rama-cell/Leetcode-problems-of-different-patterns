@@ -146,3 +146,8 @@ The practical course modules are kept separately from LeetCode problem solutions
 - `courses/python/modules/02-collections-and-dsa-tools/` — Python collections, examples and exercises.
 
 See [Courses index](courses/README.md).
+
+
+## Executable checks
+
+`scripts/test_core_solutions.py` contains Python runtime assertions for nine foundational problems: Two Sum, Valid Anagram, Group Anagrams, Longest Consecutive Sequence, Two Sum II, 3Sum, Longest Substring Without Repeating Characters, Minimum Size Subarray Sum and Subarray Sum Equals K. GitHub Actions runs these tests. This is an initial executable subset; the other problems still have documented Markdown test vectors and should be converted to automated tests incrementally.
