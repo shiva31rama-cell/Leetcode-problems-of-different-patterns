@@ -6,7 +6,7 @@ The repository contains representative core pattern folders and Java/Python impl
 
 | Pattern group | Representative path | Inventory note |
 |---|---|---|
-| Hashing | `problems/01-hashing/` | Two Sum exists in Java/Python |
+| Hashing | `problems/01-hashing/` | Two Sum, Valid Anagram, Group Anagrams and Longest Consecutive Sequence exist in Java/Python |
 | Two pointers | `problems/02-two-pointers/` | Two Sum II and 3Sum exist |
 | Sliding window | `problems/03-sliding-window/` | Two representative problems exist |
 | Prefix sum | `problems/04-prefix-sum/` | Subarray Sum Equals K exists |
