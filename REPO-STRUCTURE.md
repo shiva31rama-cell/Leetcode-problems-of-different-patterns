@@ -119,11 +119,11 @@ Some older folders use platform/descriptive filenames such as `MinStack.java`, `
 
 ## Current structural audit
 
-Latest audit found 75 problem directories:
-- 75 problem READMEs
-- 72 standard `java/Solution.java` paths
-- 73 standard `python/solution.py` paths
-- 75 dedicated `tests/test_cases.md` paths
+Latest audit found 78 problem directories:
+- 78 problem READMEs
+- 75 standard `java/Solution.java` paths
+- 76 standard `python/solution.py` paths
+- 78 dedicated `tests/test_cases.md` paths
 
 Some earlier modules use alternate file names; the counts above measure the standard naming contract, not whether those modules contain any Java/Python code. The main branch has one primary branch and the separate educational baseline branch is `brute-force-and-dry-run`.
 
