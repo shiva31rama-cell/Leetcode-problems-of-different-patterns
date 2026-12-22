@@ -43,3 +43,8 @@ For some advanced general-algorithm exercises (for example SCC, articulation poi
 3. [All 75 baseline approaches](BRUTE-FORCE/PROBLEM-BY-PROBLEM-BASELINES.md)
 4. [Repository structure](REPO-STRUCTURE.md)
 5. [LeetCode and Take U Forward links](problem-bank/EXTERNAL-PROBLEM-RESOURCES.md)
+
+
+## Open source code directly
+
+Use the [all-problem source index](BASELINE-SOURCE-INDEX.md) to open each of the 75 Java baselines, 75 Python baselines and its matching walkthrough without navigating folder by folder.
