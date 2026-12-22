@@ -100,3 +100,15 @@ Meaning:
 - `+ 1` increments the count
 
 The Java course teaches the equivalent idea using Java collections, rather than treating Python as a translation exercise.
+
+
+## Hands-on module files
+
+- [Module 1 — Programming Foundations](modules/01-programming-foundations/README.md)
+- [Module 1 exercises](modules/01-programming-foundations/EXERCISES.md)
+- [Module 1 example code](modules/01-programming-foundations/examples/foundations.py)
+- [Module 2 — Collections and DSA Tools](modules/02-collections-and-dsa-tools/README.md)
+- [Module 2 exercises](modules/02-collections-and-dsa-tools/EXERCISES.md)
+- [Module 2 example code](modules/02-collections-and-dsa-tools/examples/collections_examples.py)
+
+Complete the exercises in a blank file before reading the examples.
