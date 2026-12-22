@@ -215,3 +215,8 @@ Open the branch here:
 [brute-force-and-dry-run](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns/tree/brute-force-and-dry-run)
 
 Recommended study order: attempt the baseline first, dry-run it, implement it yourself, and only then compare with the optimized solution on `main`.
+
+
+## Hands-on programming foundations
+
+The Java and Python foundations are now actual learning modules with lesson guides, runnable example files and independent exercises: [Courses index](courses/README.md). Complete Module 1 (language foundations) and Module 2 (collections and DSA tools) before starting the full pattern sequence.
