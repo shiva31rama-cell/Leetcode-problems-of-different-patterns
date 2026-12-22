@@ -176,3 +176,25 @@ The current GitHub Actions workflow checks Python syntax, Java compilation for s
 ## Interview walkthrough
 
 For a simple explanation of the course structure, learner workflow, technology choices, pattern concepts and interview demonstration, see [INTERVIEW_GUIDE.md](INTERVIEW_GUIDE.md).
+
+
+## Placement interview course modules
+
+| Module | Focus | Expected result |
+|---|---|---|
+| 0 | Setup, Big-O and problem-solving workflow | Read constraints and estimate complexity |
+| 1 | Programming foundations | Write functions, loops, arrays/lists, strings and recursion |
+| 2 | Collections and DSA syntax | Select maps, sets, stacks, queues, heaps and sorting tools |
+| 3 | Core patterns | Recognize hashing, pointers, windows, prefix sums, binary search and stacks |
+| 4 | Trees and graphs | Traverse structures, model connectivity and find paths |
+| 5 | Backtracking and dynamic programming | Model choices, states and transitions |
+| 6 | Advanced algorithms and data structures | Use range-query structures, advanced graph and DP families |
+| 7 | Mixed interview practice | Solve unfamiliar problems and explain trade-offs |
+
+See [Course Architecture](COURSE-ARCHITECTURE.md), [Java course](courses/java/README.md), [Python course](courses/python/README.md), [Pattern Modules and Roadmap](problem-bank/PATTERN-MODULES-AND-ROADMAP.md), [Interview Preparation Guide](INTERVIEW-PREPARATION.md) and [Interview Quick Reference](INTERVIEW-QUICK-REFERENCE.md).
+
+## Honest repository inventory
+
+The latest structure audit found 75 problem directories: 75 have a README, 72 have the standard `java/Solution.java` filename, 73 have the standard `python/solution.py` filename, and 36 have dedicated `tests/test_cases.md` files. Some older modules use platform-specific filenames or rely on the central test catalogue. File presence is not evidence of personal mastery; use [the Learning Tracker](progress/LEARNING_TRACKER.md) to record work independently completed.
+
+The current GitHub Actions workflow checks Python syntax, Java compilation for standard `Solution.java` files and selected advanced-module structure. It does not execute every solution against every documented test case, so a green workflow is not proof of full algorithmic correctness.
