@@ -1,81 +1,74 @@
 # Curated Problem Catalog
 
-This is the curated inventory, not a dump of every platform problem. Problems are selected because they teach a reusable pattern, a meaningful variation, a combination, or an assessment skill.
+This is the inventory of problem modules in the repository, not a claim that every item has been independently solved by the learner.
 
-## Initial Core Set
+## Foundational and core problems
 
-| # | Source | Problem | Difficulty | Pattern | Role | Status |
-|---:|---|---|---|---|---|---|
-| 1 | LeetCode | Two Sum | Easy | Hashing | Foundation | Planned |
-| 2 | LeetCode | Group Anagrams | Medium | Hashing / Frequency | Core | Planned |
-| 3 | LeetCode | Longest Consecutive Sequence | Medium | Hashing | Core | Planned |
-| 4 | LeetCode | Valid Anagram | Easy | Frequency | Foundation | Planned |
-| 5 | LeetCode | Two Sum II - Input Array Is Sorted | Medium | Two Pointers | Foundation | Planned |
-| 6 | LeetCode | 3Sum | Medium | Two Pointers | Core | Planned |
-| 7 | LeetCode | Container With Most Water | Medium | Two Pointers | Core | Planned |
-| 8 | LeetCode | Best Time to Buy and Sell Stock | Easy | Sliding Window | Foundation | Planned |
-| 9 | LeetCode | Longest Substring Without Repeating Characters | Medium | Sliding Window | Core | Planned |
-| 10 | LeetCode | Minimum Size Subarray Sum | Medium | Sliding Window | Core | Planned |
-| 11 | LeetCode | Subarray Sum Equals K | Medium | Prefix Sum + Hashing | Bridge | Planned |
-| 12 | LeetCode | Binary Search | Easy | Binary Search | Foundation | Planned |
-| 13 | LeetCode | Search in Rotated Sorted Array | Medium | Binary Search | Variation | Planned |
-| 14 | LeetCode | Valid Parentheses | Easy | Stack | Foundation | Planned |
-| 15 | LeetCode | Daily Temperatures | Medium | Monotonic Stack | Foundation | Planned |
-| 16 | LeetCode | Linked List Cycle | Easy | Fast & Slow Pointers | Foundation | Planned |
-| 17 | LeetCode | Reverse Linked List | Easy | Linked List Reversal | Foundation | Planned |
-| 18 | LeetCode | Binary Tree Level Order Traversal | Medium | Tree BFS | Foundation | Planned |
-| 19 | LeetCode | Maximum Depth of Binary Tree | Easy | Tree DFS | Foundation | Planned |
-| 20 | LeetCode | Lowest Common Ancestor of a Binary Tree | Medium | Tree DFS | Core | Planned |
-| 21 | LeetCode | Number of Islands | Medium | Graph DFS/BFS | Foundation | Planned |
-| 22 | LeetCode | Rotting Oranges | Medium | Multi-source BFS | Foundation | Planned |
-| 23 | LeetCode | Course Schedule | Medium | Topological Sort | Core | Planned |
-| 24 | LeetCode | Number of Provinces | Medium | Union-Find / Graph | Core | Planned |
-| 25 | LeetCode | Kth Largest Element in an Array | Medium | Heap / Selection | Foundation | Planned |
-| 26 | LeetCode | Merge Intervals | Medium | Intervals | Foundation | Planned |
-| 27 | LeetCode | Jump Game | Medium | Greedy | Foundation | Planned |
-| 28 | LeetCode | Subsets | Medium | Backtracking | Foundation | Planned |
-| 29 | LeetCode | Permutations | Medium | Backtracking | Core | Planned |
-| 30 | LeetCode | House Robber | Medium | 1D DP | Foundation | Planned |
-| 31 | LeetCode | Coin Change | Medium | Knapsack-style DP | Core | Planned |
-| 32 | LeetCode | Longest Increasing Subsequence | Medium | Subsequence DP | Core | Planned |
-| 33 | LeetCode | Word Break | Medium | DP + Hashing | Bridge | Planned |
-| 34 | LeetCode | Implement Trie (Prefix Tree) | Medium | Trie | Foundation | Planned |
-| 35 | LeetCode | Single Number | Easy | XOR / Bit Manipulation | Foundation | Planned |
-| 36 | LeetCode | Counting Bits | Easy | Bit Manipulation / DP | Bridge | Planned |
+| # | Problem | Main pattern | Difficulty | Repository path |
+|---:|---|---|---|---|
+| 1 | Two Sum | Hash map / complement | Easy | `problems/01-hashing/001-two-sum/` |
+| 2 | Two Sum II | Two pointers | Medium | `problems/02-two-pointers/001-two-sum-ii/` |
+| 3 | 3Sum | Sorting + two pointers | Medium | `problems/02-two-pointers/002-3sum/` |
+| 4 | Longest Substring Without Repeating Characters | Sliding window + set/map | Medium | `problems/03-sliding-window/001-longest-substring-without-repeating-characters/` |
+| 5 | Minimum Size Subarray Sum | Variable sliding window | Medium | `problems/03-sliding-window/002-minimum-size-subarray-sum/` |
+| 6 | Subarray Sum Equals K | Prefix sum + hash map | Medium | `problems/04-prefix-sum/001-subarray-sum-equals-k/` |
+| 7 | Binary Search | Binary search | Easy | `problems/05-binary-search/001-binary-search/` |
+| 8 | Search in Rotated Sorted Array | Modified binary search | Medium | `problems/05-binary-search/002-search-in-rotated-sorted-array/` |
+| 9 | Valid Parentheses | Stack | Easy | `problems/06-stack/001-valid-parentheses/` |
+| 10 | Min Stack | Stack + auxiliary minimum state | Medium | `problems/06-stack/002-min-stack/` |
+| 11 | Daily Temperatures | Monotonic stack | Medium | `problems/07-monotonic-stack/001-daily-temperatures/` |
+| 12 | Next Greater Element | Monotonic stack | Easy/Medium | `problems/07-monotonic-stack/002-next-greater-element/` |
+| 13 | Linked List Cycle | Fast and slow pointers | Easy | `problems/08-linked-list/001-linked-list-cycle/` |
+| 14 | Reverse Linked List | Pointer reversal | Easy | `problems/08-linked-list/002-reverse-linked-list/` |
+| 15 | Binary Tree Level Order Traversal | Tree BFS | Medium | `problems/09-trees/001-binary-tree-level-order-traversal/` |
+| 16 | Maximum Depth of Binary Tree | Tree DFS | Easy | `problems/09-trees/002-maximum-depth-of-binary-tree/` |
+| 17 | Number of Islands | Grid DFS/BFS | Medium | `problems/10-graphs/001-number-of-islands/` |
+| 18 | Number of Provinces | Graph traversal / DSU | Medium | `problems/10-graphs/002-number-of-provinces/` |
+| 19 | Kth Largest Element | Heap / selection | Medium | `problems/11-heap/001-kth-largest-element/` |
+| 20 | Top K Frequent Elements | Frequency + heap | Medium | `problems/11-heaps/002-top-k-frequent-elements/` |
+| 21 | Jump Game | Greedy | Medium | `problems/12-greedy/001-jump-game/` |
+| 22 | Assign Cookies | Greedy + two pointers | Easy | `problems/12-greedy/002-assign-cookies/` |
+| 23 | Subsets | Backtracking | Medium | `problems/13-backtracking/001-subsets/` |
+| 24 | Permutations | Backtracking | Medium | `problems/13-backtracking/002-permutations/` |
+| 25 | House Robber | 1D DP | Medium | `problems/14-dynamic-programming/001-house-robber/` |
+| 26 | Coin Change | Unbounded knapsack DP | Medium | `problems/14-dynamic-programming/002-coin-change/` |
+| 27 | Implement Trie | Trie | Medium | `problems/15-trie/001-implement-trie/` |
+| 28 | Word Search II / Trie + DFS | Trie + backtracking | Hard | `problems/15-trie/002-word-search-trie/` |
+| 29 | Single Number | XOR | Easy | `problems/16-bit-manipulation/001-single-number/` |
+| 30 | Counting Bits | Bit DP | Easy | `problems/16-bit-manipulation/002-counting-bits/` |
+| 31 | Merge Intervals | Sorting + intervals | Medium | `problems/17-intervals/001-merge-intervals/` |
+| 32 | Number of Connected Components | Union-Find / graph | Medium | `problems/18-union-find/001-number-of-connected-components/` |
+| 33 | Course Schedule | Topological sort | Medium | `problems/19-topological-sort/001-course-schedule/` |
+| 34 | Rotting Oranges | Multi-source BFS | Medium | `problems/20-multi-source-bfs/001-rotting-oranges/` |
+| 35 | Network Delay Time | Dijkstra | Medium | `problems/21-shortest-path/001-network-delay-time/` |
+| 36 | Longest Increasing Subsequence | Subsequence DP | Medium | `problems/22-subsequence-dp/001-longest-increasing-subsequence/` |
+| 37 | Unique Paths | Grid DP | Medium | `problems/23-grid-dp/001-unique-paths/` |
+| 38 | Partition Equal Subset Sum | 0/1 Knapsack | Medium | `problems/24-knapsack-dp/001-partition-equal-subset-sum/` |
+| 39 | Min Cost to Connect Points | Minimum spanning tree | Medium | `problems/25-mst/001-min-cost-connect-points/` |
 
-## Advanced Variation Set
+## Advanced families
 
-| # | Source | Problem | Difficulty | Pattern | Repository |
-|---:|---|---|---|---|---|
-| 123 | General DSA | Lazy Segment Tree — Range Add + Range Sum | Advanced | Segment Tree + Lazy Propagation | `problems/27-segment-tree/002-lazy-propagation-range-sum/` |
-| 124 | General DSA | Inversion Count + Coordinate Compression | Advanced | Fenwick Tree + Compression | `problems/28-fenwick-tree/002-inversion-count-coordinate-compression/` |
-| 125 | LeetCode 421 | Maximum XOR Pair | Advanced | Binary Trie | `problems/29-advanced-trie/002-maximum-xor-pair/` |
-| 126 | General DSA | Strongly Connected Components | Advanced | Tarjan Low-Link DFS | `problems/38-advanced-graph-combinations/002-strongly-connected-components/` |
-| 127 | General DSA | 0-1 BFS | Advanced | Deque Shortest Path | `problems/38-advanced-graph-combinations/003-zero-one-bfs/` |
-| 128 | LeetCode 1143 | Longest Common Subsequence | Medium/Advanced | String DP | `problems/35-string-dp/002-longest-common-subsequence/` |
-| 129 | General DSA | Traveling Salesperson Problem | Advanced | Bitmask DP | `problems/37-bitmask-dp/002-traveling-salesperson/` |
-| 130 | General DSA | Weighted Interval Scheduling | Advanced | Interval DP + Binary Search | `problems/34-interval-scheduling/002-weighted-interval-scheduling/` |
+- `27-segment-tree`: range sum, lazy propagation, min/max queries
+- `28-fenwick-tree`: prefix/range sums, inversion count, 2D Fenwick tree
+- `29-advanced-trie`: wildcard search, maximum XOR, prefix counts and deletion
+- `30-floyd-warshall`: all-pairs shortest paths and path reconstruction / negative cycles
+- `31-bellman-ford`: constrained flights and negative-cycle variants
+- `32-k-way-merge`: merge K lists and smallest covering range
+- `33-quickselect`: kth selection and three-way partition
+- `34-interval-scheduling`: non-overlap, weighted scheduling and meeting rooms
+- `35-string-dp`: edit distance, LCS, palindromic subsequence, distinct subsequences, interleaving
+- `36-digit-dp`: repeated digits and restricted modulo state
+- `37-bitmask-dp`: partition-to-K, TSP and assignment DP
+- `38-advanced-graph-combinations`: bridges, SCC, 0-1 BFS, articulation points, DAG paths and Dijkstra state expansion
 
-## Selection Status
+See [Advanced Families Solution Map](ADVANCED-FAMILIES-SOLUTION-MAP.md) for individual paths and implementation status.
 
-This catalog intentionally grows by **pattern coverage and variation**, not raw problem count. The advanced variation set is backed by source files with Java, Python, tests, and Visualize sections.
+## Status definitions
 
-## Cross-Platform Sources
+- **Present:** a problem directory or solution file exists.
+- **Documented:** README explains the pattern and approach.
+- **Test-documented:** dedicated test cases are present.
+- **CI-checked:** the current workflow checks relevant structure or syntax.
+- **Learner-mastered:** the learner has independently solved, explained and varied the problem. Track this only in `progress/LEARNING_TRACKER.md`.
 
-Problems are mapped across:
-
-- LeetCode
-- HackerRank
-- CodeChef
-- MentorPick / Being Zero
-- HackerEarth
-- CodeSignal
-- CoderPad
-- Codility
-- Kiwi TCMS
-- OpenRank Alpha
-- Exercism
-
-See [`PLATFORM-PROBLEM-MAP.md`](PLATFORM-PROBLEM-MAP.md) and [`PLATFORM-INTEGRATION.md`](PLATFORM-INTEGRATION.md) for the transfer and test-management layer.
-
-`AlphaExercism` is not treated as a verified external platform because no authoritative current source for that exact name was found; it remains a user-supplied label only.
+These statuses are not interchangeable.
