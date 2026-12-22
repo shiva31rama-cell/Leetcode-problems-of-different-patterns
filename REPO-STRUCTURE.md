@@ -134,3 +134,15 @@ Some earlier modules use alternate file names; the counts above measure the stan
 - Do not call a syntax-only CI run a correctness test.
 - Do not mark a problem mastered just because an accepted solution exists in the repository.
 - Do not copy a video solution line-by-line; use it to check your reasoning after your own attempt.
+
+
+## Hands-on language modules
+
+The practical course modules are kept separately from LeetCode problem solutions:
+
+- `courses/java/modules/01-programming-foundations/` — Java basics, examples and exercises.
+- `courses/java/modules/02-collections-and-dsa-tools/` — Java collections, examples and exercises.
+- `courses/python/modules/01-programming-foundations/` — Python basics, examples and exercises.
+- `courses/python/modules/02-collections-and-dsa-tools/` — Python collections, examples and exercises.
+
+See [Courses index](courses/README.md).
