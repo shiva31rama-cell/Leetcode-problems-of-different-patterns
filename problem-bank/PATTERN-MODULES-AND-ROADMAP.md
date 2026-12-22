@@ -10,7 +10,7 @@ Follow the sequence; do not jump straight into advanced algorithms before the fo
 ## Module 1 — Arrays, Strings and Hashing
 **Patterns:** frequency counting, map/set lookup, complement search, basic sorting.
 
-**Repository problems:** Two Sum. Practice extensions: Valid Anagram, Group Anagrams, Longest Consecutive Sequence.
+**Repository problems:** Two Sum, Valid Anagram, Group Anagrams, Longest Consecutive Sequence.
 
 **Recognition:** duplicates, frequency, grouping, complements and membership checks.
 
