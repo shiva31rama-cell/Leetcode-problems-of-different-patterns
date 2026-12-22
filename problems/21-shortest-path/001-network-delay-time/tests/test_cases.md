@@ -1,0 +1,10 @@
+# Network Delay Time — Test Cases
+
+| n | Times | Source | Expected |
+|---:|---|---:|---:|
+| 4 | [[2,1,1],[2,3,1],[3,4,1]] | 2 | 2 |
+| 2 | [[1,2,1]] | 1 | 1 |
+| 2 | [] | 1 | -1 |
+| 3 | [[1,2,1],[2,3,2],[1,3,5]] | 1 | 3 |
+
+All nodes must be reachable from the source; otherwise return -1. Edge weights are positive in this problem.
