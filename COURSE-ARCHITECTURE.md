@@ -90,3 +90,13 @@ A module is complete for the learner only after:
 6. Stating complexity.
 7. Solving a changed variation.
 8. Explaining the approach aloud.
+
+
+## Implemented Module 1 and Module 2 lessons
+
+The hands-on Java and Python materials live under `courses/<language>/modules/`:
+
+- Module 1: foundations lessons, runnable examples and independent exercises.
+- Module 2: collection-selection lessons, runnable examples and collection-focused exercises.
+
+Navigation: [Courses index](courses/README.md), [Java Module 1](courses/java/modules/01-programming-foundations/README.md), [Java Module 2](courses/java/modules/02-collections-and-dsa-tools/README.md), [Python Module 1](courses/python/modules/01-programming-foundations/README.md), [Python Module 2](courses/python/modules/02-collections-and-dsa-tools/README.md).
