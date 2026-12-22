@@ -10,50 +10,65 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Compile Python solutions
+      - name: Compile optimized and brute-force Python sources
         shell: bash
         run: |
           set -e
           while IFS= read -r -d '' file; do
             python -m py_compile "$file"
-          done < <(find problems -type f -path '*/python/*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
-
-      - name: Run executable core Python tests
+          done < <(find problems -type f -name '*.py' -print0; find courses/python/modules -type f -name '*.py' -print0; find scripts -type f -name '*.py' -print0)
+      - name: Run optimized core Python tests
         run: python scripts/test_core_solutions.py
+      - name: Run brute-force baseline runtime tests
+        run: python scripts/test_bruteforce_core.py
 
   java-compile:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-
-      - name: Compile Java solutions
+      - name: Compile optimized and brute-force Java sources
         shell: bash
         run: |
           set -e
           mkdir -p /tmp/dsa-java
           while IFS= read -r -d '' file; do
             javac -d /tmp/dsa-java "$file"
-          done < <(find problems -type f -path '*/java/*.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
+          done < <(find problems -type f -name '*.java' -print0; find courses/java/modules -type f -name '*.java' -print0)
+
+  brute-force-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify all 78 brute-force problem baselines
+        shell: bash
+        run: |
+          set -e
+          java_count=$(find problems -type f -path '*/brute-force/java/BruteForce*.java' | wc -l)
+          python_count=$(find problems -type f -path '*/brute-force/python/brute_force.py' | wc -l)
+          guide_count=$(find problems -type f -path '*/brute-force/README.md' | wc -l)
+          test "$java_count" -eq 78
+          test "$python_count" -eq 78
+          test "$guide_count" -eq 78
+          echo "Java baselines: $java_count"
+          echo "Python baselines: $python_count"
+          echo "Per-problem dry-run guides: $guide_count"
 
   repository-contract:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Check advanced-module structure
         shell: bash
         run: |
@@ -73,7 +88,6 @@ jobs:
             test -f "$dir/python/solution.py"
             test -f "$dir/tests/test_cases.md"
           done
-
       - name: Check Visualize sections
         shell: bash
         run: |
@@ -90,7 +104,6 @@ jobs:
           do
             grep -q '👁️ Visualize Mode' "$file"
           done
-
       - name: Verify every problem has a dedicated test-case document
         shell: bash
         run: |
