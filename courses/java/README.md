@@ -95,3 +95,15 @@ Meaning:
 - `frequency` → the variable storing the map
 
 The same concept is then implemented independently in Python in the Python course.
+
+
+## Hands-on module files
+
+- [Module 1 — Programming Foundations](modules/01-programming-foundations/README.md)
+- [Module 1 exercises](modules/01-programming-foundations/EXERCISES.md)
+- [Module 1 example code](modules/01-programming-foundations/examples/FoundationExamples.java)
+- [Module 2 — Collections and DSA Tools](modules/02-collections-and-dsa-tools/README.md)
+- [Module 2 exercises](modules/02-collections-and-dsa-tools/EXERCISES.md)
+- [Module 2 example code](modules/02-collections-and-dsa-tools/examples/CollectionsExamples.java)
+
+Complete the exercises in a blank file before reading the examples.
