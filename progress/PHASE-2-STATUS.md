@@ -25,9 +25,8 @@ The repository contains representative core pattern folders and Java/Python impl
 
 ## What remains for a genuinely complete core course
 
-- Fill dedicated test directories for foundational modules.
 - Normalize legacy names carefully without breaking LeetCode signatures or references.
-- Add executable correctness tests, not only syntax compilation.
+- Add executable correctness tests, not only syntax compilation. The 75 current `tests/test_cases.md` files are documented test vectors; they are not yet automatically executed by CI.
 - Implement planned core problems currently listed only as practice extensions (for example Valid Anagram, Group Anagrams and Longest Consecutive Sequence).
 - Add a mixed-pattern assessment that does not reveal the pattern.
 
