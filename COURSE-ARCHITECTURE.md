@@ -30,7 +30,7 @@ The Java and Python courses cover language syntax independently. The minimum exi
 
 ## Module 2 — Collections and syntax
 
-Learn operation costs and usage trade-offs for maps, sets, dynamic arrays/lists, stacks, queues/deques, heaps/priority queues, sorting and binary-search utilities. Do not select a collection only because it looks familiar: choose it based on the operations required.
+Learn operation costs and usage trade-offs for maps, sets, dynamic arrays/lists, stacks, queues/deques, heaps/priority queues, sorting and binary-search utilities. Select a collection based on the operations required.
 
 ## Module 3 — Core patterns
 
@@ -63,7 +63,7 @@ Fenwick trees, segment trees, lazy propagation, advanced tries, Floyd-Warshall, 
 - `courses/java/`: Java syntax, collections, implementation templates and Java-specific pitfalls.
 - `courses/python/`: Python syntax, built-ins, collections, implementation templates and Python-specific pitfalls.
 
-Do not copy code mechanically from one language to another. Preserve the algorithmic invariant but use the idioms and complexity characteristics of each language.
+Do not copy code mechanically from one language to another. Preserve the algorithmic invariant but use language-native idioms.
 
 ## Problem-module contract
 
