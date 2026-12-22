@@ -338,7 +338,7 @@ The Java and Python implementation of a problem should solve the **same logical 
 
 ## Additional advanced test coverage audit
 
-The advanced family modules have dedicated `tests/test_cases.md` files. The earlier foundational modules are still partly documented in this central catalogue rather than in individual test folders. When filling that gap, preserve test intent and include:
+All 75 problem directories now have a dedicated `tests/test_cases.md` file. The central catalogue remains a convenient cross-problem reference. The individual files document expected inputs and outputs; they are not yet executable automated tests. When adding or changing tests, preserve test intent and include:
 - normal and boundary inputs;
 - duplicates and negative values where valid;
 - empty/null inputs where the platform permits them;
