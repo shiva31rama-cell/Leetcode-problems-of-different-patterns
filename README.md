@@ -136,7 +136,7 @@ See [workflow definition](.github/workflows/validate-dsa.yml).
 
 ## Repository status at the current audited revision
 
-The inventory contains 75 problem directories. All 75 contain a README, 72 contain the standard Java `Solution.java` filename, 73 contain the standard Python `solution.py` filename, and 36 contain a dedicated `tests/test_cases.md`. Several older modules use alternative language filenames or rely on the central test catalogue. The tracker is a learner-maintained record; repository presence does not mean personal mastery.
+The inventory contains 78 problem directories. All 75 contain a README, 72 contain the standard Java `Solution.java` filename, 73 contain the standard Python `solution.py` filename, and 36 contain a dedicated `tests/test_cases.md`. Several older modules use alternative language filenames or rely on the central test catalogue. The tracker is a learner-maintained record; repository presence does not mean personal mastery.
 
 ## Suggested weekly practice rhythm
 
@@ -169,7 +169,7 @@ Use [Pattern Modules and Roadmap](problem-bank/PATTERN-MODULES-AND-ROADMAP.md), 
 
 ## Honest repository inventory
 
-The latest structure audit found 75 problem directories: 75 have a README, 72 have the standard `java/Solution.java` filename, 73 have the standard `python/solution.py` filename, and all 75 now have dedicated `tests/test_cases.md` files. Some older problems use platform-specific filenames or rely on the central test catalogue. File presence is not evidence of personal mastery; use [the Learning Tracker](progress/LEARNING_TRACKER.md) to record work you have independently completed.
+The latest structure audit found 75 problem directories: 78 have a README, 75 have the standard `java/Solution.java` filename, 76 have the standard `python/solution.py` filename, and all 78 now have dedicated `tests/test_cases.md` files. Some older problems use platform-specific filenames or rely on the central test catalogue. File presence is not evidence of personal mastery; use [the Learning Tracker](progress/LEARNING_TRACKER.md) to record work you have independently completed.
 
 The current GitHub Actions workflow checks Python syntax, Java compilation for standard `Solution.java` files and selected advanced-module structure. It does not execute every solution against every documented test case, so a green workflow must not be described as proof of full algorithmic correctness.
 
