@@ -106,9 +106,9 @@ See [VISUALIZE-MODE.md](VISUALIZE-MODE.md), [visualization template](templates/V
 
 The current inventory contains **78 problem directories**, each with a README, Java source, Python source and dedicated `tests/test_cases.md` documentation. The standard filename counts are 75 `java/Solution.java` files and 76 `python/solution.py` files; a small number of older modules use alternative filenames.
 
-GitHub Actions checks Python syntax, compiles Java sources and verifies repository structure / test-document coverage. The Markdown test documents are expected input/output cases; they are not all executed as runtime assertions yet. A green CI result therefore confirms syntax and structure, not complete algorithmic correctness.
+GitHub Actions checks Python syntax, compiles Java sources and verifies repository structure / test-document coverage. The Markdown test documents are expected input/output cases. CI also runs executable Python assertions for nine foundational problems from hashing, two pointers, sliding window and prefix sums. The remaining problem-specific Markdown cases are not all executed as runtime assertions yet. A green CI result therefore does not prove correctness for all 78 problems.
 
-See [workflow](.github/workflows/validate-dsa.yml).
+See [workflow](.github/workflows/validate-dsa.yml) and [executable core Python tests](scripts/test_core_solutions.py).
 
 ## Learner progress
 
