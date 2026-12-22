@@ -123,7 +123,7 @@ Latest audit found 75 problem directories:
 - 75 problem READMEs
 - 72 standard `java/Solution.java` paths
 - 73 standard `python/solution.py` paths
-- 36 dedicated `tests/test_cases.md` paths
+- 75 dedicated `tests/test_cases.md` paths
 
 Some earlier modules use alternate file names; the counts above measure the standard naming contract, not whether those modules contain any Java/Python code. The main branch has one primary branch and the separate educational baseline branch is `brute-force-and-dry-run`.
 
