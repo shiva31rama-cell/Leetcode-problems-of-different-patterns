@@ -146,3 +146,29 @@ The inventory contains 75 problem directories. All 75 contain a README, 72 conta
 - 1 day: review mistakes and update the tracker.
 
 The target is independent problem-solving ability, not inflated problem counts.
+
+
+## Placement preparation modules
+
+This repository follows a clear course sequence:
+
+| Module | Focus | Outcome |
+|---|---|---|
+| 0 | Setup, Big-O and problem-solving workflow | Read constraints and estimate complexity |
+| 1 | Programming foundations | Write functions, loops, arrays/lists, strings and recursion |
+| 2 | Collections and DSA syntax | Select maps, sets, stacks, queues, heaps and sorting tools |
+| 3 | Core patterns | Recognize hashing, pointers, windows, prefix sums, binary search and stacks |
+| 4 | Trees and graphs | Traverse structures, model connectivity and find paths |
+| 5 | Backtracking and dynamic programming | Model choices, states and transitions |
+| 6 | Advanced algorithms and data structures | Use range-query structures, advanced graph and DP families |
+| 7 | Mixed interview practice | Solve unfamiliar problems and explain trade-offs |
+
+Start with [Course Architecture](COURSE-ARCHITECTURE.md), then choose the [Java course](courses/java/README.md) or [Python course](courses/python/README.md). The two language tracks follow the same algorithmic concepts but teach native syntax independently.
+
+Use [Pattern Modules and Roadmap](problem-bank/PATTERN-MODULES-AND-ROADMAP.md), [Interview Preparation Guide](INTERVIEW-PREPARATION.md), and [Interview Quick Reference](INTERVIEW-QUICK-REFERENCE.md) as the placement-preparation path.
+
+## Honest repository inventory
+
+The latest structure audit found 75 problem directories: 75 have a README, 72 have the standard `java/Solution.java` filename, 73 have the standard `python/solution.py` filename, and 36 have dedicated `tests/test_cases.md` files. Some older problems use platform-specific filenames or rely on the central test catalogue. File presence is not evidence of personal mastery; use [the Learning Tracker](progress/LEARNING_TRACKER.md) to record work you have independently completed.
+
+The current GitHub Actions workflow checks Python syntax, Java compilation for standard `Solution.java` files and selected advanced-module structure. It does not execute every solution against every documented test case, so a green workflow must not be described as proof of full algorithmic correctness.
