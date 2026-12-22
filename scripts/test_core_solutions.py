@@ -145,7 +145,7 @@ class CoreSolutionTests(unittest.TestCase):
             2,
         )
         self.assertEqual(
-            self.minimum_subarray.minSubArrayLen(4, [1, 1, 1, 1]),
+            self.minimum_subarray.minSubArrayLen(5, [1, 1, 1, 1]),
             0,
         )
 
