@@ -22,6 +22,12 @@ jobs:
             python -m py_compile "$file"
           done < <(find problems -type f -name '*.py' -print0; find courses/python/modules -type f -name '*.py' -print0)
 
+      - name: Run optimized core Python tests
+        run: python scripts/test_core_solutions.py
+
+      - name: Run brute-force baseline runtime tests
+        run: python scripts/test_bruteforce_core.py
+
   java-compile:
     runs-on: ubuntu-latest
     steps:
