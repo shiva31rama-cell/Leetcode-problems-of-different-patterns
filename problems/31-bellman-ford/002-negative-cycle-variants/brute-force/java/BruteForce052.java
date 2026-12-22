@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 class BruteForce052 {
     public boolean hasNegativeCycle(int n, int[][] edges) {
         long[] distance = new long[n];
