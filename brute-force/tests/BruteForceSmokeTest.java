@@ -64,6 +64,12 @@ public class BruteForceSmokeTest {
         BruteForceCore.TrieNaive trie = new BruteForceCore.TrieNaive();
         trie.insert("apple");
         check(trie.search("apple") && !trie.search("app") && trie.startsWith("app"), "trie");
+        char[][] board = {
+            "oaan".toCharArray(), "etae".toCharArray(),
+            "ihkr".toCharArray(), "iflv".toCharArray()
+        };
+        List<String> words = BruteForceCore.findWords(board, new String[]{"oath", "pea", "eat", "rain"});
+        check(words.contains("oath") && words.contains("eat") && words.size() == 2, "wordSearchII");
         check(BruteForceCore.singleNumber(new int[]{4, 1, 2, 1, 2}) == 4, "singleNumber");
         check(Arrays.equals(BruteForceCore.countBits(5), new int[]{0, 1, 1, 2, 1, 2}), "countBits");
         check(BruteForceCore.mergeIntervals(new int[][]{{1,3},{2,6},{8,10},{15,18}}).length == 3, "mergeIntervals");
