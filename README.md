@@ -115,3 +115,19 @@ See [workflow](.github/workflows/validate-dsa.yml) and [executable core Python t
 The repository does not assume that code presence means personal mastery. Update [progress/LEARNING_TRACKER.md](progress/LEARNING_TRACKER.md) only after solving a problem yourself, ideally without viewing the source.
 
 The standard is simple: understand it, dry-run it, implement it from a blank file, test it, and explain it.
+
+
+## Direct problem links, videos and placement resources
+
+- [Problem Resource Map](problem-bank/PROBLEM-RESOURCE-MAP.md) — clickable LeetCode links and matching Take U Forward videos/searches for the core and advanced problem inventory.
+- [Placement Preparation and Recent Drives](PREPARATION-AND-PLACEMENT-DRIVES.md) — current official career portals, recent drive references, candidate experiences, DSA, CS fundamentals and aptitude resources.
+- [Interview Preparation Guide](INTERVIEW-PREPARATION.md)
+- [Interview Quick Reference](INTERVIEW-QUICK-REFERENCE.md)
+- [Pattern Modules and Roadmap](problem-bank/PATTERN-MODULES-AND-ROADMAP.md)
+
+## Brute-force-first practice branch
+
+A separate branch keeps intentionally slower baseline approaches away from the optimized `main` solutions. It includes Java/Python reference packs for the 39 core problems, 39 core dry runs, advanced-family baseline maps, 36 advanced dry-run notes and its own compile/smoke-test workflow.
+
+- [Open the brute-force-and-dry-runs branch](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns/tree/brute-force-and-dry-runs)
+- [Branch workflow](https://github.com/shiva31rama-cell/Leetcode-problems-of-different-patterns/actions/workflows/validate-brute-force.yml)
